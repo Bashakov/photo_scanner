@@ -1,0 +1,5 @@
+numpy
+pillow
+pywin32
+PyYAML
+wia_scan
